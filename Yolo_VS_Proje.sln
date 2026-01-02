@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Yolo_VS_Proje", "Yolo_VS_Proje.csproj", "{DE058760-FC63-4953-AE76-B834F0F8292D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DE058760-FC63-4953-AE76-B834F0F8292D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE058760-FC63-4953-AE76-B834F0F8292D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE058760-FC63-4953-AE76-B834F0F8292D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE058760-FC63-4953-AE76-B834F0F8292D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79DA6E10-3256-4E2B-AF35-E1DFAAC7054B}
+	EndGlobalSection
+EndGlobal
